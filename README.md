@@ -1,6 +1,6 @@
-![Stars](https://img.shields.io/github/stars/LorenzoLaCorte/european-tech-internships-2025?style=social)
+![Stars](https://img.shields.io/github/stars/LorenzoLaCorte/european-tech-internships-2026?style=social)
 
-![Open issues](https://img.shields.io/github/issues/LorenzoLaCorte/european-tech-internships-2025?color=9cf) ![Open pull requests](https://img.shields.io/github/issues-pr/LorenzoLaCorte/european-tech-internships-2025?color=9cf)
+![Open issues](https://img.shields.io/github/issues/LorenzoLaCorte/european-tech-internships-2026?color=9cf) ![Open pull requests](https://img.shields.io/github/issues-pr/LorenzoLaCorte/european-tech-internships-2026?color=9cf)
 <!-- ![License](https://img.shields.io/github/license/fabifont/jobpilot?color=blue) ![Latest release](https://img.shields.io/github/v/release/fabifont/jobpilot) -->
 
 # European Tech Opportunities
@@ -23,6 +23,10 @@ Look for opportunities, and feel free to check out and contribute to our open-so
 ## 🛠️ Contributing
 Contributions to listings or to [**EarlyCareers**](https://earlycareers.fabifont.dev/) are very welcome! 
 Whether you're reporting bugs, enhancing documentation, or improving the code, every contribution helps.
+
+## Related lists
+- [SimplifyJobs/Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships): the US list, by Pitt CSC and Simplify.
+- [internradar.eu](https://internradar.eu): European internships and graduate roles sorted by deadline, with each company's hiring process and its rule on applying again after a rejection, checked nightly. Open data as JSON and CSV.
 
 ## Scraper
 [Check out the scraping library](https://github.com/fabifont/jobpilot)
